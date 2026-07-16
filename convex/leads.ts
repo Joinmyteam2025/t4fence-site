@@ -52,7 +52,7 @@ export const sendLeadEmail = internalAction({
     message: v.optional(v.string()),
   },
   handler: async (_ctx, args) => {
-    const RESEND_API_KEY = "re_UnifrcEq_7reLrNzSog6TU9Ty348iLrDY";
+    const RESEND_API_KEY = "RESEND_KEY_REMOVED";
     const TO_EMAIL = "t4fence@gmail.com";
 
     const now = new Date();
